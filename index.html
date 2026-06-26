@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="https://get-departure-board.vercel.app/favicon.svg">
+    <title>ГЭТ — Табло отправлений</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="header">
+        <img src="./logo.svg" alt="ГЭТ" class="logo">
+        <span class="time" id="current-time">11:08</span>
+    </div>
+
+    <div class="container">
+        <table class="routes-table">
+            <thead>
+                <tr>
+                    <th colspan="3">Следующие к отправлению</th>
+                    <th>Измененная трасса</th>
+                    <th>Время отправления</th>
+                </tr>
+            </thead>
+            <tbody id="routes-table-body">
+            </tbody>
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

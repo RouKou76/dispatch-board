@@ -1,0 +1,255 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f1f5f9;
+    color: #121212;
+}
+
+/* Основные компоненты */
+.header {
+    background: #24315b;
+    color: white;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    height: 46px;
+}
+
+.time {
+    font-size: 68px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.container {
+    padding: 24px;
+}
+
+/* Стили таблицы маршрутов */
+.routes-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #4d5b89;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.routes-table th {
+    background: #38456f;
+    color: rgba(255, 255, 255, 0.6);
+    padding: 16px;
+    text-align: left;
+    font-size: 24px;
+    font-weight: normal;
+}
+
+.routes-table td {
+    background: #24315b;
+    padding: 16px;
+    border-bottom: 1px solid #4d5b89;
+    border-right: 1px solid #4d5b89;
+}
+
+.routes-table tr:last-child td {
+    border-bottom: none;
+}
+
+.routes-table td:last-child {
+    border-right: none;
+}
+
+/* Компоненты внутри таблицы */
+.route-number {
+    font-size: 50px;
+    font-weight: 600;
+    color: white;
+}
+
+.route-name {
+    font-size: 32px;
+    font-weight: 600;
+    color: white;
+    white-space: nowrap;
+}
+
+.tags {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.tag {
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+    white-space: nowrap;
+}
+
+.route-description {
+    font-size: 30px;
+    font-weight: 400;
+    color: white;
+}
+
+.departure-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.minutes {
+    color: white;
+    font-size: 24px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 12px;
+    text-align: center;
+    min-width: 80px;
+}
+
+.departure-time {
+    font-size: 32px;
+    font-weight: 600;
+    color: white;
+}
+
+/* Цвета таймеров */
+.minutes.bg-yellow {
+    background: #E58600;
+    color: white;
+}
+
+.minutes.bg-red {
+    background: #FF3B30;
+    color: white;
+}
+
+.minutes.bg-blue {
+    background: #3257A1;
+    color: white;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .container {
+        padding: 16px;
+    }
+
+    .header {
+        padding: 12px 16px;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .time {
+        font-size: 48px;
+    }
+
+    .routes-table th,
+    .routes-table td {
+        padding: 12px 8px;
+    }
+
+    .route-number {
+        font-size: 36px;
+    }
+
+    .route-name,
+    .departure-time {
+        font-size: 24px;
+    }
+
+    .route-description {
+        font-size: 22px;
+    }
+
+    .minutes {
+        font-size: 20px;
+        padding: 6px 12px;
+    }
+
+    .tag {
+        font-size: 14px;
+        padding: 3px 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .routes-table {
+        border-radius: 8px;
+    }
+
+    .routes-table th,
+    .routes-table td {
+        padding: 10px 6px;
+    }
+
+    .route-number {
+        font-size: 28px;
+    }
+
+    .route-name,
+    .departure-time {
+        font-size: 20px;
+    }
+
+    .route-description {
+        font-size: 18px;
+    }
+
+    .minutes {
+        font-size: 18px;
+        padding: 4px 10px;
+    }
+
+    .tags {
+        gap: 4px;
+    }
+
+    .tag {
+        font-size: 12px;
+        padding: 2px 6px;
+    }
+}
+
+.indicator-cell {
+    width: 16px;
+    min-width: 16px;
+}
+
+.indicator-cell.bg-yellow {
+    background: #E58600;
+    color: white;
+}
+
+.indicator-cell.bg-red {
+    background: #FF3B30;
+    color: white;
+}
+
+.indicator-cell.bg-blue {
+    background: #3257A1;
+    color: white;
+}
+
+.indicator-cell.bg-grey {
+    background: #808080;
+    color: white;
+}
+
+.minutes.bg-grey {
+    background: #808080;
+    color: white;
+}
